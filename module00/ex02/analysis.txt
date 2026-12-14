@@ -1,0 +1,28 @@
+# 1. NOTICE PERIOD IN THE LEASE
+
+The lease requires a notice period of three months, according to Article 6.1 of the tenancy agreement. However, Article L-213 of the Galactic Union Housing Code allows the notice period to be reduced to one month in certain circumstances.
+
+# 2. REDUCED NOTICE PERIOD
+
+- **Possible:** Yes.
+- **Reason(s):** The flat is located in Light City, which is listed as a high-demand rental area in the appendix to the Housing Code. In addition, the tenant is relocating because of their employer's move to Magrathea.
+- **Article(s) of the Housing Code:** Article L-213, points 1 and 2. The tenant must state the reason in the notice letter and provide supporting evidence when sending it.
+
+# 3. EARLIEST DEPARTURE
+
+- **Letter sent:** 13 December 2026.
+- **Estimated receipt by the landlord:** In approximately 2 days.
+- **Earliest possible departure:** Approximately one month after the landlord receives the letter, around 15 January 2027, assuming the landlord receives it on 15 December 2026.
+- **Compatible with the move in 5 weeks:** Yes.
+- **Explanation:** Article L-214 states that the notice period starts when the landlord receives the letter. Under Article L-213, the notice period can be reduced to one month because the flat is in a high-demand rental area and the tenant is being relocated by their employer. Therefore, the tenant can leave within five weeks, provided the notice is properly delivered and the required supporting evidence is included.
+
+# 4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|---|---|---|
+| Article 4.1 | Requires rent to be paid exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Imposes a 10% rent penalty for each week of late payment. | Article L-220(b) |
+| Article 7.3 | Requires the tenant to take out insurance exclusively with VOGON INSURANCE. | Article L-220(d) |
+| Article 7.5 | Strictly prohibits the tenant from keeping any pet. | Article L-220(c) |
+
+These clauses are deemed unwritten under Article L-220 of the Galactic Union Housing Code, meaning they have no legal effect. The rest of the tenancy agreement remains applicable.

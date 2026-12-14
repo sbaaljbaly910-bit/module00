@@ -1,0 +1,44 @@
+MESSAGE 1
+
+Tool used:ChatGPT
+
+Original prompt:write me an email for my boss
+
+Result:The AI asked for more details about the email.
+
+Improved prompt:Write an email to Marek asking about Lumio's move to Magrathea in 5 weeks, the moving date, preparations, and covered expenses.
+
+Result:The AI wrote an email about the move.
+
+What made the difference:More details and a clear goal.
+
+
+MESSAGE 2
+
+Tool used:ChatGPT
+
+Original prompt:dinner idea
+
+Result:The AI suggested a simple dinner.
+
+Improved prompt:Suggest a quick dinner for my family of 4 while moving.
+
+Result:The AI suggested dinner.
+
+What made the difference:It included my family and situation.
+
+MESSAGE 3
+
+Tool used:ChatGPT
+
+Original prompt:explain pensions
+
+Result:The AI explained pensions.
+
+Improved prompt:Explain pensions to my 9-year-old.
+
+Result:The AI explained pensions simply.
+
+What made the difference:It specified the audience.
+
+
